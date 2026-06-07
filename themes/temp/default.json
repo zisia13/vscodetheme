@@ -1,0 +1,33 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Default",
+  "type": "dark",
+  "semanticHighlighting": true,
+  "colors": {
+    "editor.background": "#1E1E1E",
+    "editor.foreground": "#D4D4D4",
+    "foreground": "#CCCCCC",
+    "focusBorder": "#007FD4",
+    "selection.background": "#264F78",
+    "editor.selectionBackground": "#264F78",
+    "editor.lineHighlightBackground": "#FFFFFF0A",
+    "editorCursor.foreground": "#AEAFAD",
+    "editorWhitespace.foreground": "#3B3B3B",
+    "activityBar.background": "#333333",
+    "activityBar.foreground": "#CCCCCC",
+    "sideBar.background": "#252526",
+    "sideBar.foreground": "#CCCCCC",
+    "statusBar.background": "#007ACC",
+    "statusBar.foreground": "#FFFFFF",
+    "titleBar.activeBackground": "#3C3C3C",
+    "titleBar.activeForeground": "#CCCCCC",
+    "tab.activeBackground": "#1E1E1E",
+    "tab.inactiveBackground": "#2D2D2D",
+    "tab.activeForeground": "#FFFFFF",
+    "tab.inactiveForeground": "#FFFFFF80",
+
+    "editorIndentGuide.background": "#ff0000",
+    "editorIndentGuide.activeBackground": "#ff4444"
+  },
+  "tokenColors": []
+}

@@ -1,0 +1,59 @@
+{
+  "name": "mytesttheme",
+  "displayName": "mytesttheme",
+  "description": "My collection of color themes.",
+  "version": "0.0.10",
+  "publisher": "zisia13",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "configurationDefaults": {
+    "[python]": {
+      "editor.semanticHighlighting.enabled": false
+    },
+    "[Purple Hard]": {
+      "editor.semanticHighlighting.enabled": false,
+      "editor.semanticTokenColorCustomizations": {
+        "rules": {
+          "class.declaration": "#e8b658",
+          "class": "#e8b658",
+          "class.defaultLibrary": "#53ecff",
+          "type.defaultLibrary": "#53ecff",
+          "decorator": "#53ecff"
+        }
+      }
+    }
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "_Gray",
+        "uiTheme": "vs-dark",
+        "path": "./themes/_Gray.json"
+      },
+      {
+        "label": "_Purple H",
+        "uiTheme": "vs-dark",
+        "path": "./themes/_Purple H.json"
+      },
+      {
+        "label": "_Purple H+",
+        "uiTheme": "vs-dark",
+        "path": "./themes/_Purple H+.json"
+      },
+      {
+        "label": "_Purple S",
+        "uiTheme": "vs-dark",
+        "path": "./themes/_Purple S.json"
+      },
+      {
+        "label": "_Purple S+",
+        "uiTheme": "vs-dark",
+        "path": "./themes/_Purple S+.json"
+      }
+    ]
+  }
+}

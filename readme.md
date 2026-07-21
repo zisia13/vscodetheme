@@ -1,0 +1,1 @@
+![_GrayThemeScreenshot](./img/_Gray.png)

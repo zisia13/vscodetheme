@@ -13,7 +13,7 @@ if errorlevel 1 (
     exit /b 1
 )
 
-set "VSIX=%~dp0mytesttheme-0.0.10.vsix"
+set "VSIX=%~dp0zisia13-themes-0.0.13.vsix"
 if not exist "%VSIX%" (
     echo.
     echo ERROR: VSIX not found: %VSIX%

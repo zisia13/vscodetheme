@@ -1,9 +1,19 @@
 {
-  "name": "mytesttheme",
-  "displayName": "mytesttheme",
-  "description": "My collection of color themes.",
-  "version": "0.0.10",
+  "name": "zisia13-themes",
+  "displayName": "Themes",
+  "description": "Dark and purple color themes for VS Code.",
+  "version": "0.0.13",
   "publisher": "zisia13",
+  "icon": "icon.png",
+  "license": "CC-BY-NC-SA-4.0",
+  "homepage": "https://github.com/zisia13/vscodetheme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zisia13/vscodetheme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zisia13/vscodetheme/issues"
+  },
   "engines": {
     "vscode": "^1.90.0"
   },
@@ -14,7 +24,7 @@
     "[python]": {
       "editor.semanticHighlighting.enabled": false
     },
-    "[Purple Hard]": {
+    "[_Purple Medium]": {
       "editor.semanticHighlighting.enabled": false,
       "editor.semanticTokenColorCustomizations": {
         "rules": {
@@ -30,29 +40,24 @@
   "contributes": {
     "themes": [
       {
-        "label": "_Gray",
+        "label": "_Dark Neutral",
         "uiTheme": "vs-dark",
-        "path": "./themes/_Gray.json"
+        "path": "./themes/_dark-neutral.json"
       },
       {
-        "label": "_Purple H",
+        "label": "_Dark OLED",
         "uiTheme": "vs-dark",
-        "path": "./themes/_Purple H.json"
+        "path": "./themes/_dark-oled.json"
       },
       {
-        "label": "_Purple H+",
+        "label": "_Purple Medium",
         "uiTheme": "vs-dark",
-        "path": "./themes/_Purple H+.json"
+        "path": "./themes/_purple-medium.json"
       },
       {
-        "label": "_Purple S",
+        "label": "_Purple Soft",
         "uiTheme": "vs-dark",
-        "path": "./themes/_Purple S.json"
-      },
-      {
-        "label": "_Purple S+",
-        "uiTheme": "vs-dark",
-        "path": "./themes/_Purple S+.json"
+        "path": "./themes/_purple-soft.json"
       }
     ]
   }

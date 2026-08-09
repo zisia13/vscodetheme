@@ -2,7 +2,6 @@
 .vscode-test/**
 .gitignore
 .git/**
-.themes/temp/**
-
-.test.py
-.apply.bat
+themes/temp/**
+test/**
+auto.bat

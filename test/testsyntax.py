@@ -20,5 +20,4 @@ class C:
     
     @staticmethod
     def hello() -> str:
-        return "Hello, World!" 
-
+        return "Hello, World!"
